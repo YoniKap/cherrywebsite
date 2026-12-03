@@ -63,7 +63,15 @@ export const releases: Release[] = [
       height: 1200,
     },
     credits: [{ role: "Featuring", names: ["NOY"] }],
-    // TODO: streaming links once confirmed.
-    links: [],
+    links: [
+      { platform: "spotify", url: "https://open.spotify.com/track/1rIC9c6n9cKYGrqNyMu9KL" },
+      {
+        platform: "apple-music",
+        url: "https://music.apple.com/us/album/numba-six-feat-noy-single/6837849065",
+      },
+      { platform: "youtube", url: "https://www.youtube.com/watch?v=yxlyVsXuJrA" },
+      { platform: "deezer", url: "https://www.deezer.com/us/album/1152717271" },
+    ],
+    embed: { provider: "spotify", id: "track/1rIC9c6n9cKYGrqNyMu9KL" },
   },
 ];
