@@ -32,7 +32,6 @@ export const releases: Release[] = [
     type: "single",
     status: "released",
     releaseDate: "2026-09-24",
-    featured: true,
     cover: {
       src: "/images/releases/bad-bet.webp",
       alt: "Bad Bet cover: the words BAD BET in yellow serif capitals with a red offset shadow on black",
@@ -53,9 +52,18 @@ export const releases: Release[] = [
   {
     slug: "numba-six",
     title: "Numba Six",
-    // Confirmed as coming; date not announced yet. Add releaseDate when it is.
     type: "single",
-    status: "announced",
+    status: "released",
+    releaseDate: "2026-11-26",
+    featured: true,
+    cover: {
+      src: "/images/releases/numba-six.webp",
+      alt: "Numba Six cover: a painted four-pane window showing a drum kit with a cherry shirt, a deer and a snake playing cards, a Track 6 train platform at sunset, and waterfalls over a glowing shell",
+      width: 1200,
+      height: 1200,
+    },
+    credits: [{ role: "Featuring", names: ["NOY"] }],
+    // TODO: streaming links once confirmed.
     links: [],
   },
 ];

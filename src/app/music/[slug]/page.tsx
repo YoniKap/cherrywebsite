@@ -48,6 +48,11 @@ export default async function ReleasePage({ params }: PageProps<"/music/[slug]">
           release.status === "announced" && <span className="text-cherry"> · Coming soon</span>
         )}
       </p>
+      {release.credits?.map((credit) => (
+        <p key={credit.role} className="mt-2 type-kicker text-ash">
+          {credit.role} <span className="text-bone">{credit.names.join(", ")}</span>
+        </p>
+      ))}
       <div className="mt-10 max-w-3xl space-y-8">
         <PlatformLinks links={release.links} title={release.title} />
         {release.videos?.map((video) => (

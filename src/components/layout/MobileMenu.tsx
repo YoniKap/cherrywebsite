@@ -75,10 +75,6 @@ export function MobileMenu() {
               ))}
             </ol>
           </nav>
-
-          <p className="shrink-0 border-t border-bone/15 py-5 type-kicker text-ash">
-            Two guitars · bass · drums
-          </p>
         </div>
       </dialog>
     </>

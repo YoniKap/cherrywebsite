@@ -72,10 +72,9 @@ export function Hero() {
           <RisingWord word="Supreza" offset={4} className="block pl-[0.6em] italic sm:pl-[1.2em]" />
         </h1>
 
-        <div className="fade-up mt-10 grid gap-4 border-t border-bone/15 pt-5 [--delay:0.8s] sm:grid-cols-2">
-          <p className="type-kicker text-ash">Two guitars · bass · drums</p>
+        <div className="fade-up mt-10 border-t border-bone/15 pt-5 [--delay:0.8s]">
           {featured && (
-            <p className="type-kicker sm:text-right">
+            <p className="type-kicker">
               <Link href={`/music/${featured.slug}`} className="group inline-flex gap-3">
                 <span className="text-ash">Latest {RELEASE_TYPE_LABEL[featured.type]}</span>
                 <span className="link-wipe group-hover:text-mustard">{featured.title} →</span>
