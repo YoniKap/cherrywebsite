@@ -19,6 +19,7 @@ export const band: Band = {
         alt: "Cherry with head thrown back and eyes closed, playing guitar on a dark stage in black and white",
         width: 720,
         height: 900,
+        credit: "Alon Peled",
       },
     },
     {
